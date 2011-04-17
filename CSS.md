@@ -8,4 +8,3 @@
 * LESS
    * Um arquivo less em um pacote CSS é convertido antes de concatenar
    * Suportar pacotes less (concatena primeiro, converte para CSS depois)
-* Suportar SASS etc futuramente
