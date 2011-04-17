@@ -23,4 +23,7 @@
 * Gerar imagens em base64
 * Dar warnings para regras CSS ineficientes
 * Colocar timestamp nos arquivos
+* Compactar HTMLs e JSPs
+* Além do LESS, suportar SASS, SCSS
+* Além de JavaScript, suportar CoffeeScript
 * ... outras??
