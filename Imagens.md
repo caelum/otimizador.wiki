@@ -1,3 +1,10 @@
+* Ambiente de dev
+   * Concatenar imagens em Java 2D apenas
+   * Servir imagens com nome certo, mas sem conversões ou otimizações
+* Produção
+   * Concatenar usando ImageMagick
+   * Otimizar todas as imagens
+   * Fazer algum tipo de cache, porque otimizar tudo demoraria muito
 * Otimizador de imagens
    * Interface genérica
    * Implementação simples chama o ws do smushit
