@@ -4,4 +4,3 @@
 * Concatenador de arquivos
    * Pasta com extensão .js
    * Concatena primeiro, minifica depois
-* TODO suportar coffee script??
