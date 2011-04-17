@@ -1,1 +1,3 @@
-Welcome to the otimizador wiki!
+* [[CSS]]
+* [[JavaScript]]
+* [[Imagens]]
