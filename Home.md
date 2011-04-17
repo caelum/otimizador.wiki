@@ -26,5 +26,5 @@
 * Compactar HTMLs e JSPs
 * Além do LESS, suportar SASS, SCSS
 * Além de JavaScript, suportar CoffeeScript
-* Interface gráfica com painel mostrando os componentes, preview da sprite etc
+* Interface gráfica com painel mostrando os componentes, preview da sprite, stats das compressões etc
 * ... outras??
