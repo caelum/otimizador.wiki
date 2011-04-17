@@ -2,6 +2,7 @@
 
 * Zero configuration
    * Configurações que forem necessárias devem ser bem simples
+* Scala
 * Independente de plataforma
    * Tutoriais e facilidades para diversas linguagens e frameworks
 * Ambiente de Dev
